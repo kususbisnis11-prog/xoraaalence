@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>XORAAALENCE | Demon Slayer</title>
+
+<style>
+@keyframes float {
+    0%,100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+@keyframes glow {
+    0% { box-shadow: 0 0 12px #ff3c3c; }
+    50% { box-shadow: 0 0 30px #ff9f43; }
+    100% { box-shadow: 0 0 12px #ff3c3c; }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+    background:
+        linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,.9)),
+        url("https://media.tenor.com/3X9qvPpZx7UAAAAC/demon-slayer-tanjiro.gif");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+/* Container */
+.container {
+    width: 100%;
+    max-width: 430px;
+    padding: 20px;
+    text-align: center;
+    animation: float 3.5s ease-in-out infinite;
+}
+
+/* Avatar */
+.avatar {
+    width: 120px;
+    height: 120px;
+    margin: 20px auto 10px;
+    border-radius: 50%;
+    border: 3px solid #ff3c3c;
+    background: url("https://media.tenor.com/fYg91qVdXUQAAAAC/tanjiro-demon-slayer.gif") center/cover;
+    box-shadow: 0 0 25px #ff3c3c;
+}
+
+/* Title */
+h1 {
+    margin: 10px 0 5px;
+    font-size: 28px;
+    letter-spacing: 3px;
+    color: #ff9f43;
+    text-shadow: 0 0 15px #ff3c3c;
+}
+
+/* Bio */
+.bio {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.link {
+    display: block;
+    width: 100%;
+    text-decoration: none;
+    color: white;
+    padding: 16px;
+    margin-bottom: 16px;
+    border-radius: 18px;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    background: linear-gradient(90deg, #ff3c3c, #ff9f43);
+    animation: glow 2.8s infinite;
+    transition: 0.3s;
+}
+
+.link:active {
+    transform: scale(0.95);
+}
+
+/* Footer */
+footer {
+    margin-top: 25px;
+    font-size: 12px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="avatar"></div>
+
+    <h1>XORAAALENCE</h1>
+    <div class="bio">🔥 Demon Slayer • Promotion • Official Links</div>
+
+    <a href="https://wa.me/6285126250371" class="link">📱 WhatsApp</a>
+    <a href="https://t.me/SilenceOffc" class="link">💬 Telegram</a>
+    <a href="https://instagram.com/vanzyyyyyy" class="link">📸 Instagram</a>
+
+    <footer>© 2026 • XORAAALENCE</footer>
+</div>
+
+</body>
+</html>
